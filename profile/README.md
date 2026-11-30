@@ -14,10 +14,6 @@ Classic online Final Fantasy, playable natively on the devices people own today.
   <a href="https://github.com/on-anything/xiv-on-anything"><img src="icons/xiv-on-anything.png" width="32" height="32" align="absmiddle" alt=""></a>&nbsp;
   <a href="https://github.com/on-anything/xiv-on-anything"><b>XIV on Anything</b></a>
 </p>
-<p>
-  <a href="https://github.com/on-anything/xivoa-launcher"><img src="icons/xivoa-launcher.png" width="32" height="32" align="absmiddle" alt=""></a>&nbsp;
-  <a href="https://github.com/on-anything/xivoa-launcher"><b>XIV on Anything Launcher</b></a>
-</p>
 
 You bring the game from your own disc. Nothing here ships Square Enix code or data.
 
