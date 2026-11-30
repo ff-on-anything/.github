@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="A young swordsman and an armored knight back to back, between Vana'diel's crystal and Eorzea's red moon" width="100%">
+  <img src="banner.png" alt="A young swordsman and an armored knight back to back, between Vana'diel's crystal and Eorzea's red moon" width="100%">
 </p>
 
 # Final Fantasy On Anything
