@@ -7,6 +7,10 @@
 Classic online Final Fantasy, playable natively on the devices people own today.
 
 <p>
+  <a href="https://github.com/rubymatrix/xi-on-anything"><img src="icons/xi-on-anything.png" width="32" height="32" align="absmiddle" alt=""></a>&nbsp;
+  <a href="https://github.com/rubymatrix/xi-on-anything"><b>XI on Anything</b></a>
+</p>
+<p>
   <a href="https://github.com/on-anything/xiv-on-anything"><img src="icons/xiv-on-anything.png" width="32" height="32" align="absmiddle" alt=""></a>&nbsp;
   <a href="https://github.com/on-anything/xiv-on-anything"><b>XIV on Anything</b></a>
 </p>
