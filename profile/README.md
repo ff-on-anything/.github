@@ -2,7 +2,7 @@
   <img src="banner.jpg" alt="A young swordsman and an armored knight back to back, between Vana'diel's crystal and Eorzea's red moon" width="100%">
 </p>
 
-# On Anything
+# Final Fantasy On Anything
 
 Classic online Final Fantasy, playable natively on the devices people own today.
 
