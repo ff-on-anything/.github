@@ -8,7 +8,7 @@ Classic online Final Fantasy, playable natively on the devices people own today.
 
 | Project | What it is |
 |---|---|
-| [XIV on Anything](https://github.com/on-anything/xiv-on-anything) | The original FINAL FANTASY XIV (1.23b), natively on Mac, iPhone, iPad and Android |
+| [XIV on Anything](https://github.com/on-anything/xiv-on-anything) | The original FINAL FANTASY XIV 1.x |
 | [XIV on Anything Launcher](https://github.com/on-anything/xivoa-launcher) | Install from your own disc, patch to 1.23b, sign in and play |
 
 You bring the game from your own disc. Nothing here ships Square Enix code or data.
